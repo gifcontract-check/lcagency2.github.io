@@ -48,7 +48,7 @@ const Header = () => {
             </Link>
           ))}
           <Button asChild>
-            <Link href="/#proposal">Obtenir une proposition</Link>
+            <Link href="/#contact">Nous contacter</Link>
           </Button>
         </nav>
         <div className="md:hidden">
@@ -74,8 +74,8 @@ const Header = () => {
                     </Link>
                   ))}
                   <Button asChild size="lg" className="mt-4">
-                    <Link href="/#proposal" onClick={closeMobileMenu}>
-                      Obtenir une proposition
+                    <Link href="/#contact" onClick={closeMobileMenu}>
+                      Nous contacter
                     </Link>
                   </Button>
                 </nav>

@@ -8,17 +8,17 @@ const Hero = () => {
        <div className="container relative z-10 mx-auto px-4 text-center md:px-6">
         <div className="max-w-3xl mx-auto space-y-6">
             <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-            Créons votre vitrine numérique du futur.
+              Créons votre <span className="bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">vitrine numérique</span> du futur.
             </h1>
             <p className="text-lg text-muted-foreground md:text-xl">
             Vision Web transforme vos idées en sites web performants, esthétiques et sur-mesure. Donnez vie à votre présence en ligne.
             </p>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Button asChild size="lg">
-                <Link href="/services">Découvrir nos services</Link>
+                <Link href="/#services">Découvrir nos services</Link>
             </Button>
             <Button asChild size="lg" variant="outline">
-                <Link href="/proposal">Obtenir une proposition</Link>
+                <Link href="/#contact">Nous contacter</Link>
             </Button>
             </div>
         </div>
