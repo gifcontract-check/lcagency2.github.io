@@ -49,7 +49,7 @@ const Services = () => {
         />
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => (
-            <Card key={index} className="text-center transition-transform hover:scale-105 hover:shadow-lg">
+            <Card key={index} className="text-center transition-transform hover:scale-105 hover:shadow-lg hover:shadow-accent/10 border-border hover:border-accent/50">
               <CardHeader className="items-center">
                 {service.icon}
                 <CardTitle className="font-headline pt-4">{service.title}</CardTitle>

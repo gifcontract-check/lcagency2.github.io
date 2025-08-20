@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 const Hero = () => {
   return (
     <section className="relative flex h-[calc(100vh-80px)] min-h-[500px] w-full items-center justify-center bg-background py-12 md:py-24 lg:py-32">
-       <div className="absolute inset-0 bg-primary/5"></div>
+       <div className="absolute inset-0 bg-background [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
        <div className="container relative z-10 mx-auto px-4 text-center md:px-6">
         <div className="max-w-3xl mx-auto space-y-6">
-            <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
+            <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
             Créons votre vitrine numérique du futur.
             </h1>
             <p className="text-lg text-muted-foreground md:text-xl">

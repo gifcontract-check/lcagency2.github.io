@@ -33,7 +33,7 @@ const Header = () => {
     <header
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
-        isScrolled ? "bg-card shadow-md" : "bg-transparent"
+        isScrolled ? "bg-background/80 backdrop-blur-sm border-b border-border" : "bg-transparent"
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
@@ -43,7 +43,7 @@ const Header = () => {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-primary transition-colors hover:text-accent"
+              className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               {link.label}
             </Link>
@@ -56,11 +56,11 @@ const Header = () => {
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6 text-primary" />
+                <Menu className="h-6 w-6 text-foreground" />
                 <span className="sr-only">Ouvrir le menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[280px] bg-card p-6">
+            <SheetContent side="right" className="w-[280px] bg-background p-6">
               <div className="flex flex-col gap-8">
                 <Logo />
                 <nav className="flex flex-col gap-6">
@@ -69,7 +69,7 @@ const Header = () => {
                       key={link.href}
                       href={link.href}
                       onClick={closeMobileMenu}
-                      className="text-lg font-medium text-primary transition-colors hover:text-accent"
+                      className="text-lg font-medium text-foreground transition-colors hover:text-accent"
                     >
                       {link.label}
                     </Link>
