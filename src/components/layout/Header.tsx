@@ -10,8 +10,7 @@ import Logo from "../Logo";
 
 const navLinks = [
   { href: "/", label: "Accueil" },
-  { href: "/services", label: "Services" },
-  { href: "/about", label: "À propos" },
+  { href: "/#services", label: "Services" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -49,7 +48,7 @@ const Header = () => {
             </Link>
           ))}
           <Button asChild>
-            <Link href="/proposal">Obtenir une proposition</Link>
+            <Link href="/#proposal">Obtenir une proposition</Link>
           </Button>
         </nav>
         <div className="md:hidden">
@@ -75,7 +74,7 @@ const Header = () => {
                     </Link>
                   ))}
                   <Button asChild size="lg" className="mt-4">
-                    <Link href="/proposal" onClick={closeMobileMenu}>
+                    <Link href="/#proposal" onClick={closeMobileMenu}>
                       Obtenir une proposition
                     </Link>
                   </Button>

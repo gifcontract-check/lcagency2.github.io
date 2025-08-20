@@ -46,13 +46,8 @@ const Footer = () => {
             <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Vision Web. Tous droits réservés.</p>
              <ul className="flex gap-4">
               <li>
-                <Link href="/services" className="text-sm hover:text-accent">
+                <Link href="/#services" className="text-sm hover:text-accent">
                   Services
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="text-sm hover:text-accent">
-                  À propos
                 </Link>
               </li>
             </ul>
