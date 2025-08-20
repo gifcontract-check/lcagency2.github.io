@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Carousel,
@@ -34,11 +33,18 @@ const testimonials = [
     avatar: "https://placehold.co/100x100.png",
     hint: "business woman"
   },
+  {
+    name: "Marc Dubois",
+    company: "Restaurateur",
+    quote: "Une équipe à l'écoute qui a su créer un site à l'image de mon restaurant. Je recommande vivement !",
+    avatar: "https://placehold.co/100x100.png",
+    hint: "chef portrait",
+  }
 ];
 
 const Testimonials = () => {
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-background">
+    <section id="testimonials" className="py-16 md:py-24 bg-card">
       <div className="container mx-auto px-4 md:px-6">
         <SectionHeader
           title="Ce que disent nos clients"
@@ -50,30 +56,24 @@ const Testimonials = () => {
               align: "start",
               loop: true,
             }}
-            className="w-full max-w-4xl mx-auto"
+            className="w-full max-w-6xl mx-auto"
           >
             <CarouselContent>
               {testimonials.map((testimonial, index) => (
-                <CarouselItem key={index}>
-                  <div className="p-1">
-                    <Card>
-                      <CardContent className="flex flex-col items-center justify-center p-8 text-center">
-                        <Image
-                          src={testimonial.avatar}
-                          alt={testimonial.name}
-                          width={80}
-                          height={80}
-                          className="mb-4 rounded-full"
-                          data-ai-hint={testimonial.hint}
-                        />
-                        <p className="text-lg italic text-muted-foreground">
+                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/2">
+                  <div className="p-4">
+                    <Card className="h-full border-border bg-background/50">
+                      <CardContent className="flex flex-col items-center justify-center p-8 text-center h-full">
+                        <p className="text-lg italic text-muted-foreground mb-6">
                           &ldquo;{testimonial.quote}&rdquo;
                         </p>
-                        <div className="mt-4 font-bold text-primary">
-                          {testimonial.name}
-                        </div>
-                        <div className="text-sm text-muted-foreground">
-                          {testimonial.company}
+                        <div className="mt-auto">
+                            <div className="font-bold text-primary">
+                            {testimonial.name}
+                            </div>
+                            <div className="text-sm text-muted-foreground">
+                            {testimonial.company}
+                            </div>
                         </div>
                       </CardContent>
                     </Card>
