@@ -11,9 +11,8 @@ import Logo from "../Logo";
 const navLinks = [
   { href: "/", label: "Accueil" },
   { href: "/services", label: "Services" },
-  { href: "/portfolio", label: "Réalisations" },
   { href: "/about", label: "À propos" },
-  { href: "/contact", label: "Contact" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const Header = () => {
