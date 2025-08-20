@@ -16,6 +16,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send } from "lucide-react";
+import { submitContactForm } from "@/app/actions/contact";
 
 const formSchema = z.object({
   name: z.string().min(2, "Le nom doit contenir au moins 2 caractères."),
@@ -36,13 +37,21 @@ export function ContactForm() {
   });
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
-    // Placeholder for submission logic
-    console.log(values);
-    toast({
-      title: "Message envoyé !",
-      description: "Nous vous répondrons dans les plus brefs délais.",
-    });
-    form.reset();
+    const result = await submitContactForm(values);
+
+    if (result.success) {
+      toast({
+        title: "Message envoyé !",
+        description: "Nous vous répondrons dans les plus brefs délais.",
+      });
+      form.reset();
+    } else {
+       toast({
+        title: "Erreur",
+        description: result.error,
+        variant: "destructive",
+      });
+    }
   }
 
   return (
