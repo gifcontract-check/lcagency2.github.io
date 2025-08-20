@@ -1,0 +1,101 @@
+SaleID,Product,Quantity,Price,Date,CustomerID,Country
+1,Laptop,2,1200.00,2023-01-15,101,USA
+2,Keyboard,5,75.00,2023-01-15,102,Canada
+3,Mouse,3,25.00,2023-01-16,103,UK
+4,Monitor,1,300.00,2023-01-16,101,USA
+5,Webcam,4,50.00,2023-01-17,104,Germany
+6,Printer,1,250.00,2023-01-17,105,France
+7,Headphones,10,100.00,2023-01-18,102,Canada
+8,Speakers,2,150.00,2023-01-18,106,Australia
+9,Tablet,1,400.00,2023-01-19,107,Japan
+10,Smartphone,2,800.00,2023-01-19,103,UK
+11,External Hard Drive,3,80.00,2023-01-20,104,Germany
+12,USB Drive,20,10.00,2023-01-20,105,France
+13,Router,1,70.00,2023-01-21,101,USA
+14,Modem,1,60.00,2023-01-21,106,Australia
+15,Gaming Console,1,500.00,2023-01-22,107,Japan
+16,Game,5,60.00,2023-01-22,102,Canada
+17,Graphics Card,1,350.00,2023-01-23,103,UK
+18,Motherboard,1,150.00,2023-01-23,104,Germany
+19,CPU,1,200.00,2023-01-24,105,France
+20,RAM,4,80.00,2023-01-24,106,Australia
+21,SSD,2,120.00,2023-01-25,107,Japan
+22,Power Supply,1,90.00,2023-01-25,101,USA
+23,Case,1,70.00,2023-01-26,102,Canada
+24,Fan,10,15.00,2023-01-26,103,UK
+25,Operating System,1,120.00,2023-01-27,104,Germany
+26,Software,3,50.00,2023-01-27,105,France
+27,Subscription,1,10.00,2023-01-28,106,Australia
+28,Service,2,200.00,2023-01-28,107,Japan
+29,Warranty,1,50.00,2023-01-29,101,USA
+30,Insurance,1,30.00,2023-01-29,102,Canada
+31,Laptop Bag,1,40.00,2023-01-30,103,UK
+32,Screen Protector,5,10.00,2023-01-30,104,Germany
+33,Cleaning Kit,3,15.00,2023-01-31,105,France
+34,Mousepad,10,5.00,2023-01-31,106,Australia
+35,Keyboard Cover,5,8.00,2023-02-01,107,Japan
+36,Webcam Cover,10,3.00,2023-02-01,101,USA
+37,Printer Cartridges,2,40.00,2023-02-02,102,Canada
+38,Paper,10,20.00,2023-02-02,103,UK
+39,Desk,1,150.00,2023-02-03,104,Germany
+40,Chair,1,100.00,2023-02-03,105,France
+41,Lamp,2,30.00,2023-02-04,106,Australia
+42,Organizer,3,20.00,2023-02-04,107,Japan
+43,Notebook,5,10.00,2023-02-05,101,USA
+44,Pen,20,2.00,2023-02-05,102,Canada
+45,Pencil,20,1.00,2023-02-06,103,UK
+46,Eraser,10,0.50,2023-02-06,104,Germany
+47,Ruler,5,3.00,2023-02-07,105,France
+48,Stapler,2,12.00,2023-02-07,106,Australia
+49,Staples,10,5.00,2023-02-08,107,Japan
+50,Scissors,2,8.00,2023-02-08,101,USA
+51,Tape,5,4.00,2023-02-09,102,Canada
+52,Glue,3,3.00,2023-02-09,103,UK
+53,Marker,10,2.50,2023-02-10,104,Germany
+54,Highlighter,10,2.50,2023-02-10,105,France
+55,Whiteboard,1,50.00,2023-02-11,106,Australia
+56,Whiteboard Markers,5,10.00,2023-02-11,107,Japan
+57,Whiteboard Eraser,2,5.00,2023-02-12,101,USA
+58,Flip Chart,1,30.00,2023-02-12,102,Canada
+59,Flip Chart Paper,5,15.00,2023-02-13,103,UK
+60,Projector,1,400.00,2023-02-13,104,Germany
+61,Projector Screen,1,100.00,2023-02-14,105,France
+62,Presentation Clicker,1,20.00,2023-02-14,106,Australia
+63,Extension Cord,2,15.00,2023-02-15,107,Japan
+64,Power Strip,3,20.00,2023-02-15,101,USA
+65,Batteries,10,10.00,2023-02-16,102,Canada
+66,Calculator,1,25.00,2023-02-16,103,UK
+67,Shredder,1,80.00,2023-02-17,104,Germany
+68,Binding Machine,1,120.00,2023-02-17,105,France
+69,Laminator,1,70.00,2023-02-18,106,Australia
+70,Labels,10,5.00,2023-02-18,107,Japan
+71,Envelopes,20,10.00,2023-02-19,101,USA
+72,Stamps,30,0.60,2023-02-19,102,Canada
+73,Packaging Tape,5,8.00,2023-02-20,103,UK
+74,Bubble Wrap,3,15.00,2023-02-20,104,Germany
+75,Shipping Box,10,3.00,2023-02-21,105,France
+76,Packing Peanuts,1,20.00,2023-02-21,106,Australia
+77,Scale,1,40.00,2023-02-22,107,Japan
+78,Scanner,1,100.00,2023-02-22,101,USA
+79,Fax Machine,1,150.00,2023-02-23,102,Canada
+80,Telephone,1,50.00,2023-02-23,103,UK
+81,Answering Machine,1,40.00,2023-02-24,104,Germany
+82,Conference Phone,1,200.00,2023-02-24,105,France
+83,Video Conferencing System,1,500.00,2023-02-25,106,Australia
+84,Microphone,2,60.00,2023-02-25,107,Japan
+85,Camera,1,300.00,2023-02-26,101,USA
+86,Lighting,2,80.00,2023-02-26,102,Canada
+87,Green Screen,1,50.00,2023-02-27,103,UK
+88,Tripod,2,30.00,2023-02-27,104,Germany
+89,Drone,1,400.00,2023-02-28,105,France
+90,Action Camera,1,200.00,2023-02-28,106,Australia
+91,Binoculars,1,100.00,2023-03-01,107,Japan
+92,Telescope,1,300.00,2023-03-01,101,USA
+93,Microscope,1,250.00,2023-03-02,102,Canada
+94,Chemistry Set,1,50.00,2023-03-02,103,UK
+95,Robotics Kit,1,150.00,2023-03-03,104,Germany
+96,Building Blocks,5,30.00,2023-03-03,105,France
+97,Art Supplies,10,20.00,2023-03-04,106,Australia
+98,Craft Supplies,10,25.00,2023-03-04,107,Japan
+99,Musical Instrument,1,100.00,2023-03-05,101,USA
+100,Board Game,3,40.00,2023-03-05,102,Canada
