@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 import Logo from "../Logo";
 import SectionHeader from "../SectionHeader";
-import { ContactForm } from "../ContactForm";
 
 const Footer = () => {
   return (
@@ -10,31 +9,20 @@ const Footer = () => {
        <div id="contact" className="container mx-auto px-4 py-16 md:px-6 md:py-24">
         <SectionHeader
           title="Contactez-nous"
-          subtitle="Une question, un projet ? N'hésitez pas à nous contacter. Notre équipe est là pour vous aider."
+          subtitle="Une question, un projet ? N'hésitez pas à nous contacter. Mon équipe et moi sommes là pour vous aider."
         />
 
-        <div className="mt-12 grid max-w-6xl mx-auto gap-12 md:grid-cols-2">
-            <div className="bg-card p-8 rounded-lg border">
-                <ContactForm />
-            </div>
-
-            <div className="space-y-8">
+        <div className="mt-12 max-w-3xl mx-auto text-center">
+            <div className="bg-card p-8 rounded-lg border space-y-6">
                 <div>
-                    <h3 className="font-headline text-2xl font-bold text-foreground">Nos Coordonnées</h3>
-                    <p className="text-muted-foreground mt-2">Contactez-nous directement via cet email.</p>
+                    <h3 className="font-headline text-2xl font-bold text-foreground">Prêt à commencer ?</h3>
+                    <p className="text-muted-foreground mt-2">Contactez-moi directement par e-mail pour discuter de votre projet et donner vie à vos idées.</p>
                 </div>
-                <div className="space-y-4">
-                    <div className="flex items-start gap-4">
-                        <div className="flex-shrink-0 mt-1">
-                            <Mail className="h-6 w-6 text-accent"/>
-                        </div>
-                        <div>
-                            <h4 className="font-semibold text-foreground">Email</h4>
-                            <a href="mailto:flex.bnb88@gmail.com" className="text-muted-foreground hover:text-accent">flex.bnb88@gmail.com</a>
-                        </div>
-                    </div>
+                <div className="flex items-center justify-center gap-4">
+                    <Mail className="h-6 w-6 text-accent"/>
+                    <a href="mailto:flex.bnb88@gmail.com" className="text-xl font-mono text-foreground hover:text-accent">flex.bnb88@gmail.com</a>
                 </div>
-                 <div className="mt-8">
+                 <div className="mt-8 pt-6 border-t border-border/50">
                      <Logo />
                  </div>
             </div>
