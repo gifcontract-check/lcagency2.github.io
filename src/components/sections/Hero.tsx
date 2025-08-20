@@ -14,11 +14,11 @@ const Hero = () => {
             Vision Web transforme vos idées en sites web performants, esthétiques et sur-mesure. Donnez vie à votre présence en ligne.
             </p>
             <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Button asChild size="lg">
+            <Button asChild size="lg" className="font-headline">
                 <Link href="/#services">Découvrir nos services</Link>
             </Button>
-            <Button asChild size="lg" variant="outline">
-                <Link href="/#contact">Nous contacter</Link>
+            <Button asChild size="lg" variant="outline" className="font-headline">
+                <Link href="/#contact">Commencer</Link>
             </Button>
             </div>
         </div>
